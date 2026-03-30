@@ -1,0 +1,12 @@
+{
+  "name": "image-transcriber",
+  "version": "1.0.0",
+  "description": "Chrome extension that extracts and summarizes text from images using local OCR",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/copy-tesseract.js"
+  },
+  "dependencies": {
+    "tesseract.js": "^5.1.1"
+  }
+}

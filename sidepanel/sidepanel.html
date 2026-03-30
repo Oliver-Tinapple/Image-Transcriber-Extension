@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Transcriber</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Image Transcriber</h1>
+      <p class="subtitle">Extract &amp; summarize text from images</p>
+    </header>
+
+    <div id="controls">
+      <button id="scan-btn">Scan Images</button>
+    </div>
+
+    <div id="progress-container" class="hidden">
+      <div id="progress-bar-outer">
+        <div id="progress-bar-inner"></div>
+      </div>
+      <p id="progress-message">Starting...</p>
+    </div>
+
+    <div id="results-container" class="hidden">
+      <div id="results-header">
+        <h2 id="page-title"></h2>
+        <p id="page-url"></p>
+        <div id="results-stats"></div>
+        <div id="results-actions">
+          <button id="copy-all-btn" class="btn-secondary">Copy All</button>
+          <button id="copy-summary-btn" class="btn-secondary">Copy Summary</button>
+        </div>
+      </div>
+
+      <section id="summary-section">
+        <h3>Summary</h3>
+        <div id="summary-content"></div>
+      </section>
+
+      <section id="image-results-section">
+        <h3>Images (<span id="image-count">0</span> with text)</h3>
+        <div id="image-results-content"></div>
+      </section>
+    </div>
+
+    <div id="error-container" class="hidden">
+      <p id="error-message"></p>
+      <button id="retry-btn">Retry</button>
+    </div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
